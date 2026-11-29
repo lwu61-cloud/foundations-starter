@@ -4,6 +4,7 @@
 This is the homework assignment on Nested Loops and List.
 Students are required to complete the following codes of score analyzer.
 """
+
 # Initialize student scores:
 student1 = [24,68,75]
 student2 = [76,49,53]
