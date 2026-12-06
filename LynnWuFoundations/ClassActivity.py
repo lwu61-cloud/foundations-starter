@@ -29,7 +29,6 @@ def main():
     # method 1: print(newmenu.sort)
     #print(new_menu.sort()) 
     # method 2:newlist.sort
-    #  print(newlist)
     new_menu.sort()
     print(new_menu)
    
