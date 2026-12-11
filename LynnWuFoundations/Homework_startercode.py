@@ -13,7 +13,7 @@ class_scores =[student1, student2,student3]
 def show_menu():
     """This function shows a menu to ask what parts does user want to call on"""
     print("1: change one score value")
-    print("2:add one new score value")
+    print("2: add one new score value")
     print("3: add a new student list")
     print("4: calculate average value of each student")
     print("5: convert the class_score list to a 2-D score table")
