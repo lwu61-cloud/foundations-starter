@@ -27,10 +27,13 @@ def main():
     # print the list
     # Instructor should use # to control which method to execute
     # method 1: print(newmenu.sort)
-    #print(new_menu.sort()) 
+    
+    #print(new_menu.sort())
+    
     # method 2:newlist.sort
-    new_menu.sort()
-    print(new_menu)
+    
+    #new_menu.sort()
+    #print(new_menu)
    
 
 if __name__ == "__main__":
